@@ -16,7 +16,7 @@ graph TD;
     B-->D;
     C-->D;
     W-->D;
-    E-->V;
+    E-->W;
 ```
 
 </details>
